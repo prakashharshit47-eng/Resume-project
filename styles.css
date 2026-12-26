@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  --ink: #17233b;
+  --muted: #65728a;
+  --accent: #6b5ce7;
+  --accent-dark: #5143c4;
+  --paper: #f5f7fc;
+  --line: #e7eaf2;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.site-header {
+  height: 76px;
+  padding: 0 max(6vw, 24px);
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font: 800 1.15rem Manrope, sans-serif;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-dark);
+  background: #f0efff;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+main {
+  width: min(1000px, 88%);
+  margin: 46px auto 60px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 35px #27345b0a;
+  margin-bottom: 22px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr;
+  gap: 36px;
+  align-items: center;
+  padding: 44px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.hero h1,
+.page-heading h1 {
+  font: 800 clamp(2.3rem, 5vw, 3.6rem)/1.15 Manrope, sans-serif;
+  margin: 8px 0 14px;
+}
+
+.lead {
+  font-size: 1.08rem;
+  color: var(--muted);
+  max-width: 580px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 11px 18px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--accent-dark);
+}
+
+.portrait-wrap {
+  justify-self: center;
+  width: 205px;
+  height: 205px;
+}
+
+.portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 7px solid #f0efff;
+}
+
+.portrait-placeholder {
+  display: none;
+  width: 100%;
+  height: 100%;
+  place-content: center;
+  text-align: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e6e3ff, #dceafa);
+  color: var(--accent-dark);
+  font-weight: 700;
+  border: 7px solid #f0efff;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.content-grid .card {
+  margin-bottom: 0;
+}
+
+h2 {
+  font: 700 1.35rem Manrope, sans-serif;
+  margin: 0 0 18px;
+}
+
+h3 {
+  font-size: 1.02rem;
+  margin: 9px 0 1px;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 2px 0 8px;
+  font-size: 0.92rem;
+}
+
+.timeline-item {
+  padding: 0 0 15px 15px;
+  border-left: 2px solid #e1ddff;
+  margin: 0 0 15px;
+}
+
+.tag {
+  font-size: 0.68rem;
+  color: var(--accent-dark);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.chips span {
+  background: #f0efff;
+  color: #5143c4;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.subheading {
+  margin-top: 26px;
+}
+
+.page-heading {
+  margin: 0 0 25px;
+}
+
+.page-heading h1 {
+  font-size: 2.8rem;
+}
+
+.biodata-card {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 34px;
+}
+
+.bio-photo {
+  width: 190px;
+  height: 190px;
+}
+
+.details-list {
+  margin: 0;
+}
+
+.details-list div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.details-list div:last-child {
+  border: 0;
+}
+
+dt {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.privacy-note {
+  font-size: 0.87rem;
+  color: var(--muted);
+  background: #fff9e9;
+  border-left: 3px solid #e5b947;
+  padding: 12px 15px;
+  border-radius: 5px;
+}
+
+.text-link {
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 680px) {
+  .site-header {
+    height: 65px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    z-index: 2;
+    right: 6%;
+    top: 58px;
+    background: white;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px #17233b18;
+    flex-direction: column;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .portrait-wrap {
+    grid-row: 1;
+    width: 150px;
+    height: 150px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .biodata-card {
+    grid-template-columns: 1fr;
+  }
+
+  .bio-photo {
+    margin: auto;
+    width: 155px;
+    height: 155px;
+  }
+
+  .details-list div {
+    grid-template-columns: 115px 1fr;
+    gap: 10px;
+  }
+
+  .card {
+    padding: 23px;
+  }
+
+  main {
+    margin-top: 28px;
+  }
+}
